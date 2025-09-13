@@ -1,0 +1,22 @@
+h1{
+    position: relative;
+    top:35px;
+}
+h2{
+   position: relative;
+    top:40px;
+} 
+.button2{
+    position: relative;
+    top:50px;
+    border-radius: 8px;
+    padding:10px;
+    background-color: goldenrod;
+    box-shadow:2px 2px 7px;
+}
+body{
+    background-color: rgb(90, 141, 175);
+    background-image: url("https://img.freepik.com/premium-photo/cartoon-monkey-with-sad-look-his-face-generative-ai_958165-101066.jpg?w=2000");
+background-size:cover;
+height:100vh;
+}

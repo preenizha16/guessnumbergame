@@ -1,0 +1,35 @@
+body{
+    background-image:url("https://th.bing.com/th/id/R.e265b4f2000a4109cd0cf73c986337ef?rik=dubP50l86lkmxQ&riu=http%3a%2f%2fwallpapercave.com%2fwp%2fG7fC6GW.png&ehk=iBxNoKLLnxJ6GGwFMAxXstg4sM2K40BIEQWoBmLoXIg%3d&risl=&pid=ImgRaw&r=0");
+     height:100vh;
+     background-size: cover;
+}
+.number-box{
+    font-style: italic;
+    font-family: Georgia, serif;
+    position: relative;
+    top:200px;
+    right:100px;
+font-weight: bold;
+   }
+   .button{
+    background-color:goldenrod;
+    border-radius: 20px;
+   }
+   #guess{
+    background-color:rgb(154, 152, 146);
+    border-radius: 20px;
+   padding:10px;
+   }
+   .chances{
+    position: relative;
+    right:20px;
+   }
+   #li{
+    position: relative;
+    right:20px;
+   }
+   .label{
+    position: relative;
+    right:20px;
+    bottom:10px;
+   }
